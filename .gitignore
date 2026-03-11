@@ -1,0 +1,5 @@
+﻿# Ignore local editor files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
